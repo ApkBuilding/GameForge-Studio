@@ -1,5 +1,7 @@
 # GameForge Studio
 
+![GameForge Studio logo](editor/logo.svg)
+
 GameForge Studio is an experimental cross-platform 3D scene editor starter for Android, tablets, and desktop browsers.
 
 ## Current MVP
