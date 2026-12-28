@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d946ef"/><stop offset=".52" stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="10" y="10" width="236" height="236" rx="52" fill="#0b1020" stroke="#26345a" stroke-width="5"/>
+<path d="M128 31 207 76v104l-79 45-79-45V76z" fill="#151b32" stroke="url(#g)" stroke-width="8" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="m128 31 79 45-79 46-79-46z" fill="#242b49" stroke="url(#f)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M128 122v103m0-103 79-46M128 122 49 76" fill="none" stroke="url(#g)" stroke-width="5"/>
+<path d="m108 91 56 37-56 37z" fill="#e879f9" stroke="#fff" stroke-width="4" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="m128 31 79 45-79 46-79-46z" fill="none" stroke="#c4b5fd" stroke-width="3"/>
+</svg>
